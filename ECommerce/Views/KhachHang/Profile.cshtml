@@ -1,0 +1,9 @@
+﻿@{
+    ViewData["Title"] = "Thông tin cá nhân";
+}
+
+<h1>Thông tin cá nhân</h1>
+<div class="container">
+    <h2>Welcome @Context.User.Identity.Name</h2>
+    <a asp-action="DangXuat">Đăng xuất</a>
+</div>
