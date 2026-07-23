@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "E:\\Project 3\\ECommerce\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -82,11 +86,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "ECommerce\\wwwroot\\index.html",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\wwwroot\\index.html",
+              "RelativeToolTip": "ECommerce\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-07-23T18:18:12.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "appsettings.json",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\appsettings.json",
               "RelativeDocumentMoniker": "ECommerce\\appsettings.json",
@@ -98,7 +115,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "CartController.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\CartController.cs",
               "RelativeDocumentMoniker": "ECommerce\\Controllers\\CartController.cs",
@@ -111,7 +128,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "VnPayLibrary.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\VnPayLibrary.cs",
               "RelativeDocumentMoniker": "ECommerce\\Helpers\\VnPayLibrary.cs",
@@ -123,7 +140,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Program.cs",
               "RelativeDocumentMoniker": "ECommerce\\Program.cs",
@@ -135,7 +152,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "_LayoutCustomer.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Shared\\_LayoutCustomer.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Shared\\_LayoutCustomer.cshtml",
@@ -147,7 +164,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Detail.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HangHoa\\Detail.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\HangHoa\\Detail.cshtml",
@@ -155,12 +172,11 @@
               "RelativeToolTip": "ECommerce\\Views\\HangHoa\\Detail.cshtml",
               "ViewState": "AgIAAAwBAAAAAAAAAAAQwDMBAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-23T15:07:12.776Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-23T15:07:12.776Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "KhachHangController.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\KhachHangController.cs",
               "RelativeDocumentMoniker": "ECommerce\\Controllers\\KhachHangController.cs",
@@ -168,12 +184,11 @@
               "RelativeToolTip": "ECommerce\\Controllers\\KhachHangController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T05:59:49.205Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-22T05:59:49.205Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "IVnPayService.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\IVnPayService.cs",
               "RelativeDocumentMoniker": "ECommerce\\Services\\IVnPayService.cs",
@@ -185,7 +200,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "NhaCungCap.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Data\\NhaCungCap.cs",
               "RelativeDocumentMoniker": "ECommerce\\Data\\NhaCungCap.cs",
@@ -197,7 +212,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "ProductItem.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HangHoa\\ProductItem.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\HangHoa\\ProductItem.cshtml",
@@ -209,7 +224,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "VnPaymentResponseModel.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\VnPaymentResponseModel.cs",
               "RelativeDocumentMoniker": "ECommerce\\ViewModels\\VnPaymentResponseModel.cs",
@@ -221,7 +236,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "PaypalClient.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\PaypalClient.cs",
               "RelativeDocumentMoniker": "ECommerce\\Helpers\\PaypalClient.cs",
@@ -233,7 +248,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "_DanhSachHangHoa.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Shared\\_DanhSachHangHoa.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Shared\\_DanhSachHangHoa.cshtml",
@@ -245,7 +260,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Checkout.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Cart\\Checkout.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Cart\\Checkout.cshtml",
@@ -257,7 +272,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "VnPayService.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\VnPayService.cs",
               "RelativeDocumentMoniker": "ECommerce\\Services\\VnPayService.cs",
@@ -269,7 +284,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "PaymentFail.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Cart\\PaymentFail.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Cart\\PaymentFail.cshtml",
@@ -281,7 +296,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "Success.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Cart\\Success.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Cart\\Success.cshtml",
@@ -293,7 +308,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "MySetting.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\MySetting.cs",
               "RelativeDocumentMoniker": "ECommerce\\Helpers\\MySetting.cs",
