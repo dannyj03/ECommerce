@@ -42,6 +42,7 @@ namespace ECommerce.Controllers
                     khachHang.MatKhau = model.MatKhau.ToMd5Hash(khachHang.RandomKey);
                     khachHang.HieuLuc = true; //sẽ xử lý khi dùng email để active
                     khachHang.VaiTro = 0; //vai trò khách hàng (tạm thời)
+                    khachHang.NgaySinh = model.NgaySinh ?? DateTime.Now;
 
                     if (Hinh != null)
                     {
@@ -50,15 +51,15 @@ namespace ECommerce.Controllers
 
                     db.Add(khachHang);
                     db.SaveChanges();
-                    return RedirectToAction("Index", "HangHoa");
+                    return RedirectToAction("DangNhap");
                 }
                 catch (Exception ex)
                 {
-                    var mess = $"{ex.Message} shh";
+                    ModelState.AddModelError("", $"Đăng ký thất bại: {ex.Message}");
                 }
             }
 
-            return View();
+            return View(model);
         }
         #endregion
 
@@ -128,7 +129,15 @@ namespace ECommerce.Controllers
         [Authorize]
         public IActionResult Profile()
         {
-            return View();
+            var maKh = User.FindFirstValue(MySetting.CLAIM_CUSTOMERID);
+            var khachHang = db.KhachHangs.SingleOrDefault(kh => kh.MaKh == maKh);
+
+            if (khachHang == null)
+            {
+                return RedirectToAction("DangNhap");
+            }
+
+            return View(khachHang);
         }
 
         [Authorize]

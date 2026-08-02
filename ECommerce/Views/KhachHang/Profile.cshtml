@@ -1,9 +1,67 @@
-﻿@{
+﻿@model ECommerce.Data.KhachHang
+@{
     ViewData["Title"] = "Thông tin cá nhân";
 }
 
-<h1>Thông tin cá nhân</h1>
-<div class="container">
-    <h2>Welcome @Context.User.Identity.Name</h2>
-    <a asp-action="DangXuat">Đăng xuất</a>
+<div class="container-fluid py-5">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+
+                <div class="d-flex align-items-center mb-4">
+                    <img src="~/img/khachhang/@(Model.Hinh ?? "default-avatar.png")"
+                         class="rounded-circle me-4"
+                         style="width:100px; height:100px; object-fit:cover;"
+                         onerror="this.src='/img/default-avatar.png'" />
+                    <div>
+                        <h2 class="mb-1">@Model.HoTen</h2>
+                        <span class="badge @(Model.HieuLuc ? "bg-success" : "bg-danger")">
+                            @(Model.HieuLuc ? "Tài khoản đang hoạt động" : "Tài khoản bị khóa")
+                        </span>
+                    </div>
+                </div>
+
+                <div class="card p-4">
+                    <table class="table table-borderless mb-0">
+                        <tbody>
+                            <tr>
+                                <th style="width:200px;">Mã khách hàng</th>
+                                <td>@Model.MaKh</td>
+                            </tr>
+                            <tr>
+                                <th>Họ tên</th>
+                                <td>@Model.HoTen</td>
+                            </tr>
+                            <tr>
+                                <th>Giới tính</th>
+                                <td>@(Model.GioiTinh ? "Nam" : "Nữ")</td>
+                            </tr>
+                            <tr>
+                                <th>Ngày sinh</th>
+                                <td>@Model.NgaySinh.ToString("dd/MM/yyyy")</td>
+                            </tr>
+                            <tr>
+                                <th>Email</th>
+                                <td>@Model.Email</td>
+                            </tr>
+                            <tr>
+                                <th>Điện thoại</th>
+                                <td>@(Model.DienThoai ?? "Chưa cập nhật")</td>
+                            </tr>
+                            <tr>
+                                <th>Địa chỉ</th>
+                                <td>@(Model.DiaChi ?? "Chưa cập nhật")</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="d-flex gap-2 mt-4">
+                    <a asp-action="ChinhSuaProfile" class="btn border-secondary py-2 px-4 text-primary">Chỉnh sửa thông tin</a>
+                    <a asp-action="DangXuat" class="btn border-danger py-2 px-4 text-danger">Đăng xuất</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
 </div>

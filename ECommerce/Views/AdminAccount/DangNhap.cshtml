@@ -1,0 +1,25 @@
+﻿
+@{
+    ViewData["Title"] = "Đăng nhập Admin";
+}
+
+<div style="min-height:400px; padding-top: 180px;">
+
+<h3>Đăng nhập quản trị</h3>
+
+<form asp-controller="AdminAccount" asp-action="DangNhap" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="mb-3">
+        <label>Tên đăng nhập</label>
+        <input type="text" name="maNV" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Mật khẩu</label>
+        <input type="password" name="matKhau" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Đăng nhập</button>
+</form>
+    </div>

@@ -1,0 +1,47 @@
+﻿@model List<ECommerce.Data.KhachHang>
+@{
+    ViewData["Title"] = "Quản lý khách hàng";
+    Layout = "_LayoutAdmin";
+}
+
+
+<h3>Quản lý tài khoản khách hàng</h3>
+
+<table class="table table-bordered table-hover align-middle">
+    <thead class="table-light">
+        <tr>
+            <th>Mã KH</th>
+            <th>Họ tên</th>
+            <th>Email</th>
+            <th>Điện thoại</th>
+            <th>Vai trò</th>
+            <th>Trạng thái</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var kh in Model)
+        {
+            <tr>
+                <td>@kh.MaKh</td>
+                <td>@kh.HoTen</td>
+                <td>@kh.Email</td>
+                <td>@kh.DienThoai</td>
+                <td>@(kh.VaiTro == 0 ? "Khách hàng" : $"Cấp {kh.VaiTro}")</td>
+                <td>
+                    <span class="badge @(kh.HieuLuc ? "bg-success" : "bg-danger")">
+                        @(kh.HieuLuc ? "Đang hoạt động" : "Đã khóa")
+                    </span>
+                </td>
+                <td>
+                    <form asp-action="ToggleKhoa" method="post" class="d-inline">
+                        <input type="hidden" name="maKh" value="@kh.MaKh" />
+                        <button type="submit" class="btn btn-sm @(kh.HieuLuc ? "btn-danger" : "btn-success")">
+                            @(kh.HieuLuc ? "Khóa" : "Mở khóa")
+                        </button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

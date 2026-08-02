@@ -1,25 +1,16 @@
 ﻿<!DOCTYPE html>
-
 <html>
 <head>
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewBag.Title</title>
     <meta charset="utf-8">
     <meta content="" name="keywords">
     <meta content="" name="description">
 
-    <!-- Google Web Fonts -->
     <!-- Google Web Fonts (Inter) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <style>
-            /* Ép toàn bộ website dùng font Inter */
-            body, h1, h2, h3, h4, h5, h6, p, a, span, button {
-                font-family: 'Inter', sans-serif !important;
-            }
-    </style>
 
     <!-- Icon Font Stylesheet -->
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
@@ -29,27 +20,82 @@
     <link href="~/lib/lightbox/css/lightbox.min.css" rel="stylesheet">
     <link href="~/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
 
-
     <!-- Customized Bootstrap Stylesheet -->
     <link href="~/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Template Stylesheet -->
     <link href="~/css/style.css" rel="stylesheet">
+
+    <style>
+            /* 1. Ép toàn bộ website dùng font Inter */
+            body, h1, h2, h3, h4, h5, h6, p, a, span, button, input {
+                font-family: 'Inter', sans-serif !important;
+            }
+
+            /* 2. CHỐNG VỠ GIAO DIỆN: Triệt tiêu thanh cuộn ngang khi kéo nhỏ cửa sổ */
+            html, body {
+                max-width: 100% !important;
+                overflow-x: hidden !important;
+            }
+
+            /* 3. Ép tất cả hình ảnh tự động co giãn 100% theo khung chứa */
+            img {
+                max-width: 100% !important;
+                height: auto !important;
+            }
+
+            /* 4. Đè style cứng của Template: Bắt buộc khung chứa co giãn linh hoạt */
+            .container, .container-fluid {
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+
+            /* Khoảng trống bù phía trên do Navbar dùng fixed-top */
+            .main-content {
+                margin-top: 160px;
+                min-height: 500px;
+            }
+
+            /* 5. RESPONSIVE DÀNH CHO MÀN HÌNH NHỎ (< 992px) */
+            @@media (max-width: 991.98px) {
+                                              .main-content {
+                                              margin-top: 90px;
+                                              }
+                /* Menu co lại thành dạng thả xuống (Dropdown) gọn gàng */
+                                              .navbar-collapse {
+                                              position: absolute;
+                                              top: 100%;
+                                              left: 0;
+                                              right: 0;
+                                              background: #ffffff !important;
+                                              padding: 15px 20px;
+                                              box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+                                              z-index: 999;
+                                              }
+
+                                              .navbar-nav .nav-link {
+                                              padding: 10px 0 !important;
+                                              border-bottom: 1px solid #eee;
+                                              }
+                                              }
+    </style>
+
     @RenderSection("Styles", required: false)
 </head>
 <body>
     <div>
         <!-- Spinner Start -->
-        <div id="spinner" class="show w-100 vh-100 bg-white position-fixed translate-middle top-50 start-50  d-flex align-items-center justify-content-center">
+        <div id="spinner" class="show w-100 vh-100 bg-white position-fixed translate-middle top-50 start-50 d-flex align-items-center justify-content-center">
             <div class="spinner-grow text-primary" role="status"></div>
         </div>
         <!-- Spinner End -->
         <!-- Navbar start -->
-        <div class="container-fluid fixed-top">
+        <div class="container-fluid fixed-top px-0">
+            <!-- Topbar (Hiện trên PC, ẩn trên màn hình nhỏ) -->
             <div class="container topbar bg-primary d-none d-lg-block">
                 <div class="d-flex justify-content-between">
                     <div class="top-info ps-2">
-                        <small class="me-3"><i class="fas fa-map-marker-alt me-2 text-secondary"></i> <a href="#" class="text-white">387A Lê Văn Khương , Q12, TP-HCM</a></small>
+                        <small class="me-3"><i class="fas fa-map-marker-alt me-2 text-secondary"></i> <a href="#" class="text-white">387A Lê Văn Khương, Q12, TP-HCM</a></small>
                         <small class="me-3"><i class="fas fa-envelope me-2 text-secondary"></i><a href="#" class="text-white">dancheese460@gmail.com</a></small>
                     </div>
                     <div class="top-link pe-2">
@@ -59,26 +105,50 @@
                     </div>
                 </div>
             </div>
-            <div class="container px-0">
-                <nav class="navbar navbar-light bg-white navbar-expand-xl">
-                    <a href="index.html" class="navbar-brand"><h1 class="text-primary display-6">MDShop</h1></a>
-                    <button class="navbar-toggler py-2 px-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+
+            <!-- Main Navigation Bar -->
+            <div class="container px-0 position-relative">
+                <nav class="navbar navbar-light bg-white navbar-expand-lg py-3 px-4">
+                    <a asp-controller="Home" asp-action="Index" class="navbar-brand">
+                        <h1 class="text-primary display-6 mb-0">MDShop</h1>
+                    </a>
+
+                    <!-- Nút 3 gạch mở Menu khi thu nhỏ màn hình -->
+                    <button class="navbar-toggler py-2 px-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
                         <span class="fa fa-bars text-primary"></span>
                     </button>
+
                     <div class="collapse navbar-collapse bg-white" id="navbarCollapse">
                         <div class="navbar-nav mx-auto">
                             <a asp-controller="Home" asp-action="Index" class="nav-item nav-link">Home</a>
                             <a asp-controller="HangHoa" asp-action="Index" class="nav-item nav-link">Shop</a>
-                            <a asp-controller="KhachHang" asp-action="DangKy" class="nav-item nav-link">Đăng Ký</a>
+                            @if (!User.Identity!.IsAuthenticated)
+                            {
+                                <a asp-controller="KhachHang" asp-action="DangKy" class="nav-item nav-link">Đăng Ký</a>
+                            }
                         </div>
-                        <div class="d-flex m-3 me-0">
-                            <button class="btn-search btn border border-secondary btn-md-square rounded-circle bg-white me-4" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="fas fa-search text-primary"></i></button>
+                        <div class="d-flex m-3 me-0 align-items-center">
+                            <!-- Nút mở Tìm kiếm -->
+                            <button class="btn-search btn border border-secondary btn-md-square rounded-circle bg-white me-4" data-bs-toggle="modal" data-bs-target="#searchModal">
+                                <i class="fas fa-search text-primary"></i>
+                            </button>
 
+                            <!-- Component Giỏ hàng -->
                             @await Component.InvokeAsync("Cart")
 
-                            <a asp-action="DangNhap" asp-controller="KhachHang" class="my-auto" title="Đăng Nhập">
-                                <i class="fas fa-user fa-2x"></i>
-                            </a>
+                            <!-- Icon Tài khoản -->
+                            @if (User.Identity!.IsAuthenticated)
+                            {
+                                <a asp-action="Profile" asp-controller="KhachHang" class="my-auto ms-4" title="Tài khoản của tôi">
+                                    <i class="fas fa-user fa-2x text-primary"></i>
+                                </a>
+                            }
+                            else
+                            {
+                                <a asp-action="DangNhap" asp-controller="KhachHang" class="my-auto ms-4" title="Đăng Nhập">
+                                    <i class="fas fa-user fa-2x text-primary"></i>
+                                </a>
+                            }
                         </div>
                     </div>
                 </nav>
@@ -95,22 +165,18 @@
                     </div>
                     <div class="modal-body d-flex align-items-center">
                         <div class="input-group w-75 mx-auto d-flex">
-                            <input id="searchText" type="search" class="form-control p-3" placeholder="Từ khóa" aria-describedby="search-icon-1">
-                            <span id="searchButton" class="input-group-text p-3"><i class="fa fa-search"></i></span>
+                            <input id="searchText" type="search" class="form-control p-3" placeholder="Từ khóa..." aria-describedby="search-icon-1">
+                            <span id="searchButton" class="input-group-text p-3" style="cursor: pointer;"><i class="fa fa-search"></i></span>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
         <!-- Modal Search End -->
-
-
-        <div style="min-height:400px;">
+        <!-- Body Content -->
+        <div class="main-content container px-3">
             @RenderBody()
         </div>
-
-
-
 
         @await Html.PartialAsync("_Footer")
     </div>
@@ -118,7 +184,6 @@
     <!-- Back to Top -->
     <a href="#" class="btn btn-primary border-3 border-primary rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>
 
-        
     <!-- JavaScript Libraries -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
@@ -132,12 +197,38 @@
     @RenderSection("Scripts", required: false)
 
     <script>
-        $(document).ready(function () {
-            $('#searchButton').click(function () {
-                let url = `HangHoa/Search?query=` +$('#searchText').val();
-                window.location.href = url;
+            $(document).ready(function() {
+                function doSearch() {
+                    let query = $('#searchText').val().trim();
+                    if (query) {
+                        let url = `@Url.Action("Search", "HangHoa")?query=` + encodeURIComponent(query);
+                        window.location.href = url;
+                    }
+                }
+
+                $('#searchButton').click(function() {
+                    doSearch();
+                });
+
+                $('#searchText').keypress(function(e) {
+                    if (e.which === 13) {
+                        doSearch();
+                    }
+                });
             });
-        });
     </script>
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+            var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+            (function() {
+                var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+                s1.async = true;
+                s1.src = 'https://embed.tawk.to/6a694b113595631d4e9275ab/1julkqfs8';
+                s1.charset = 'UTF-8';
+                s1.setAttribute('crossorigin', '*');
+                s0.parentNode.insertBefore(s1, s0);
+            })();
+    </script>
+    <!--End of Tawk.to Script-->
 </body>
 </html>

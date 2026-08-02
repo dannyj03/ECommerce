@@ -23,13 +23,23 @@ builder.Services.AddSession(options =>
     options.Cookie.MaxAge = TimeSpan.FromHours(1);
 });
 
+builder.Services.AddSignalR();
+builder.Services.AddScoped<INotificationService, NotificationService>();
+
 builder.Services.AddAutoMapper(typeof(AutoMapperProfile));
 
-builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme).AddCookie(options =>
-{
-    options.LoginPath = "/KhachHang/DangNhap";
-    options.AccessDeniedPath = "/AccessDenied";
-});
+builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
+    .AddCookie(CookieAuthenticationDefaults.AuthenticationScheme, options =>
+    {
+        options.LoginPath = "/KhachHang/DangNhap";
+        options.AccessDeniedPath = "/AccessDenied";
+    })
+    .AddCookie(MySetting.ADMIN_SCHEME, options =>
+    {
+        options.LoginPath = "/AdminAccount/DangNhap";
+        options.AccessDeniedPath = "/AdminAccount/AccessDenied";
+        options.Cookie.Name = "AdminAuth";
+    });
 
 //đăng ký PaypalClient singleton()
 builder.Services.AddSingleton(x => new PaypalClient(
@@ -39,6 +49,12 @@ builder.Services.AddSingleton(x => new PaypalClient(
 ));
 
 builder.Services.AddSingleton<IVnPayService, VnPayService>();
+
+builder.Services.Configure<GhnOptions>(builder.Configuration.GetSection("GhnOptions"));
+builder.Services.AddHttpClient<IGhnService, GhnService>();
+
+//Service kiểm tra phân quyền
+builder.Services.AddScoped<IPhanQuyenService, PhanQuyenService>();
 
 var app = builder.Build();
 
@@ -64,5 +80,8 @@ app.UseAuthorization();
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");
+
+app.MapHub<ECommerce.Hubs.AdminNotificationHub>("/hubs/admin-notify");
+app.MapHub<ECommerce.Hubs.CustomerNotificationHub>("/hubs/customer-notify");
 
 app.Run();

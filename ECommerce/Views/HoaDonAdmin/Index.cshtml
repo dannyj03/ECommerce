@@ -1,0 +1,37 @@
+﻿@model List<ECommerce.Data.HoaDon>
+@{
+    ViewData["Title"] = "Quản lý đơn hàng";
+    Layout = "_LayoutAdmin";
+}
+
+<h3>Danh sách đơn hàng</h3>
+
+<table class="table table-bordered table-hover align-middle">
+    <thead class="table-light">
+        <tr>
+            <th>Mã HĐ</th>
+            <th>Khách hàng</th>
+            <th>Ngày đặt</th>
+            <th>Điện thoại</th>
+            <th>Trạng thái</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var hd in Model)
+        {
+            <tr>
+                <td>#@hd.MaHd</td>
+                <td>@(hd.HoTen ?? hd.MaKhNavigation?.HoTen)</td>
+                <td>@hd.NgayDat.ToString("HH:mm dd/MM/yyyy")</td>
+                <td>@hd.DienThoai</td>
+                <td>
+                    <span class="badge bg-info text-dark">@hd.MaTrangThaiNavigation?.TenTrangThai</span>
+                </td>
+                <td>
+                    <a asp-action="Detail" asp-route-id="@hd.MaHd" class="btn btn-sm btn-primary">Xem chi tiết</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

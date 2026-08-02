@@ -46,5 +46,34 @@
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
     @await RenderSectionAsync("Scripts", required: false)
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+            var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+            (function(){
+            var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+            s1.async=true;
+            s1.src='https://embed.tawk.to/6a694b113595631d4e9275ab/1julkqfs8';
+            s1.charset='UTF-8';
+            s1.setAttribute('crossorigin','*');
+            s0.parentNode.insertBefore(s1,s0);
+            })();
+    </script>
+    <!--End of Tawk.to Script-->
+    @if (User.Identity!.IsAuthenticated)
+    {
+        <script src="https://cdn.jsdelivr.net/npm/@@microsoft/signalr@8.0.0/dist/browser/signalr.min.js"></script>
+        <script>
+                const customerConn = new signalR.HubConnectionBuilder()
+                    .withUrl("/hubs/customer-notify")
+                    .withAutomaticReconnect()
+                    .build();
+
+                customerConn.on("OrderStatusChanged", (data) => {
+                    alert(`Đơn hàng #${data.maHd} vừa được cập nhật trạng thái.`);
+                });
+
+                customerConn.start().catch(err => console.error(err));
+        </script>
+    }
 </body>
 </html>

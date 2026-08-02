@@ -1,0 +1,21 @@
+﻿@model ECommerce.ViewModels.ThongKeVM
+@{
+    ViewData["Title"] = "Thống kê";
+    Layout = "_LayoutAdmin";
+}
+<h3>Thống kê hệ thống</h3>
+<canvas id="chartDoanhThu"></canvas>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+<script>
+    const ctx = document.getElementById('chartDoanhThu');
+    new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: [@Html.Raw(string.Join(",", Model.DoanhThuTheoThang.Select(x => $"'{x.Thang}/{x.Nam}'")))],
+            datasets: [{
+                label: 'Doanh thu',
+                data: [@string.Join(",", Model.DoanhThuTheoThang.Select(x => x.DoanhThu))]
+            }]
+        }
+    });
+</script>

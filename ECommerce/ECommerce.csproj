@@ -1,80 +1,28 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
-  <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
-    <Nullable>enable</Nullable>
-    <ImplicitUsings>enable</ImplicitUsings>
-  </PropertyGroup>
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
 
-  <ItemGroup>
-    <Compile Include="obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs" />
-    <Compile Include="obj\Debug\net8.0\ECommerce.AssemblyInfo.cs" />
-    <Compile Include="obj\Debug\net8.0\ECommerce.GlobalUsings.g.cs" />
-    <Compile Include="obj\Debug\net8.0\ECommerce.RazorAssemblyInfo.cs" />
-  </ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.0" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.0">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.0">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="8.0.0" />
+	</ItemGroup>
 
-  <ItemGroup>
-    <Content Include="obj\Debug\net8.0\ApiEndpoints.json" />
-    <Content Include="obj\Debug\net8.0\ECommerce.csproj.FileListAbsolute.txt" />
-    <Content Include="obj\Debug\net8.0\rjimswa.dswa.cache.json" />
-    <Content Include="obj\Debug\net8.0\rjsmcshtml.dswa.cache.json" />
-    <Content Include="obj\Debug\net8.0\rjsmrazor.dswa.cache.json" />
-    <Content Include="obj\Debug\net8.0\rpswa.dswa.cache.json" />
-    <Content Include="obj\Debug\net8.0\scopedcss\bundle\ECommerce.styles.css" />
-    <Content Include="obj\Debug\net8.0\scopedcss\projectbundle\ECommerce.bundle.scp.css" />
-    <Content Include="obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css" />
-    <Content Include="obj\Debug\net8.0\staticwebassets.build.endpoints.json" />
-    <Content Include="obj\Debug\net8.0\staticwebassets.build.json" />
-    <Content Include="obj\Debug\net8.0\staticwebassets.development.json" />
-    <Content Include="obj\Debug\net8.0\staticwebassets.references.upToDateCheck.txt" />
-    <Content Include="obj\Debug\net8.0\staticwebassets.removed.txt" />
-    <Content Include="obj\Debug\net8.0\staticwebassets.upToDateCheck.txt" />
-    <Content Include="obj\ECommerce.csproj.nuget.dgspec.json" />
-    <Content Include="obj\project.assets.json" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.0" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.0">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
-    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.0">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
-    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="8.0.0" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="Data\" />
-    <Folder Include="obj\Debug\net8.0\staticwebassets\" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Include="obj\Debug\net8.0\apphost.exe" />
-    <None Include="obj\Debug\net8.0\ECommerce.AssemblyInfoInputs.cache" />
-    <None Include="obj\Debug\net8.0\ECommerce.assets.cache" />
-    <None Include="obj\Debug\net8.0\ECommerce.csproj.AssemblyReference.cache" />
-    <None Include="obj\Debug\net8.0\ECommerce.csproj.BuildWithSkipAnalyzers" />
-    <None Include="obj\Debug\net8.0\ECommerce.csproj.CoreCompileInputs.cache" />
-    <None Include="obj\Debug\net8.0\ECommerce.csproj.Up2Date" />
-    <None Include="obj\Debug\net8.0\ECommerce.dll" />
-    <None Include="obj\Debug\net8.0\ECommerce.GeneratedMSBuildEditorConfig.editorconfig" />
-    <None Include="obj\Debug\net8.0\ECommerce.genruntimeconfig.cache" />
-    <None Include="obj\Debug\net8.0\ECommerce.MvcApplicationPartsAssemblyInfo.cache" />
-    <None Include="obj\Debug\net8.0\ECommerce.pdb" />
-    <None Include="obj\Debug\net8.0\ECommerce.RazorAssemblyInfo.cache" />
-    <None Include="obj\Debug\net8.0\refint\ECommerce.dll" />
-    <None Include="obj\Debug\net8.0\ref\ECommerce.dll" />
-    <None Include="obj\Debug\net8.0\staticwebassets.build.json.cache" />
-    <None Include="obj\Debug\net8.0\swae.build.ex.cache" />
-    <None Include="obj\ECommerce.csproj.codegeneration.targets" />
-    <None Include="obj\ECommerce.csproj.nuget.g.props" />
-    <None Include="obj\ECommerce.csproj.nuget.g.targets" />
-    <None Include="obj\project.nuget.cache" />
-  </ItemGroup>
+	<ItemGroup>
+		<Folder Include="Data\" />
+	</ItemGroup>
 
 </Project>

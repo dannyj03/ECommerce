@@ -12,13 +12,15 @@ namespace ECommerce.Controllers
         private readonly PaypalClient _paypalClient;
         private readonly HshopContext db;
         private readonly IVnPayService _vnPayservice;
+        private readonly INotificationService _notify;
+        private readonly IGhnService _ghn;
 
-
-        public CartController(HshopContext context, PaypalClient paypalClient, IVnPayService vnPayservice)
+        public CartController(HshopContext context, PaypalClient paypalClient, IVnPayService vnPayservice, INotificationService notify)
         {
             _paypalClient = paypalClient;
             db = context;
             _vnPayservice = vnPayservice;
+            _notify = notify;
         }
 
         public List<CartItem> Cart => HttpContext.Session.Get<List<CartItem>>(MySetting.CART_KEY) ?? new List<CartItem>();
@@ -87,7 +89,7 @@ namespace ECommerce.Controllers
 
         [Authorize]
         [HttpPost]
-        public IActionResult Checkout(CheckoutVM model, string payment = "COD")
+        public async Task<IActionResult> Checkout(CheckoutVM model, string payment = "COD")
         {
             if (ModelState.IsValid)
             {
@@ -96,7 +98,7 @@ namespace ECommerce.Controllers
 
                     var vnPayModel = new VnPaymentRequestModel
                     {
-                        Amount = Cart.Sum(p => p.ThanhTien) ,
+                        Amount = Cart.Sum(p => p.ThanhTien),
                         CreatedDate = DateTime.Now,
                         Description = $"{model.HoTen} {model.DienThoai}",
                         FullName = model.HoTen,
@@ -120,7 +122,8 @@ namespace ECommerce.Controllers
                     DienThoai = model.DienThoai ?? khachHang.DienThoai,
                     NgayDat = DateTime.Now,
                     CachThanhToan = "COD",
-                    CachVanChuyen = "GRAB",
+                    CachVanChuyen = "GHN",
+                    PhiVanChuyen = model.PhiVanChuyen, 
                     MaTrangThai = 0,
                     GhiChu = model.GhiChu
                 };
@@ -147,19 +150,24 @@ namespace ECommerce.Controllers
                     db.AddRange(cthds);
                     db.SaveChanges();
                     db.Database.CommitTransaction();
-
-                    HttpContext.Session.Set<List<CartItem>>(MySetting.CART_KEY, new List<CartItem>());
-
-                    return View("Success");
-                }
-                catch
+                    }
+                    catch
                 {
                     db.Database.RollbackTransaction();
+                    return View(Cart);
                 }
-            }
 
-            return View(Cart);
+                try
+                {
+                    await _notify.ThongBaoDonHangMoiAsync(hoadon);
+                }
+                catch { }
+
+                HttpContext.Session.Set<List<CartItem>>(MySetting.CART_KEY, new List<CartItem>());
+            }
+            return View("Success");
         }
+
 
         [Authorize]
         public IActionResult PaymentSuccess()
@@ -189,7 +197,7 @@ namespace ECommerce.Controllers
                 return BadRequest(error);
             }
         }
-        private HoaDon LuuDonHang(string cachThanhToan)
+        private async Task<HoaDon> LuuDonHang(string cachThanhToan)
         {
             var customerId = HttpContext.User.Claims.SingleOrDefault(p => p.Type == MySetting.CLAIM_CUSTOMERID)?.Value;
             var khachHang = db.KhachHangs.SingleOrDefault(kh => kh.MaKh == customerId);
@@ -224,17 +232,21 @@ namespace ECommerce.Controllers
                 db.AddRange(cthds);
                 db.SaveChanges();
                 transaction.Commit();
-
-                // Xóa giỏ hàng sau khi lưu thành công
-                HttpContext.Session.Set(MySetting.CART_KEY, new List<CartItem>());
-
-                return hoadon;
             }
             catch
             {
                 transaction.Rollback();
                 throw;
             }
+
+            try
+            {
+                await _notify.ThongBaoDonHangMoiAsync(hoadon);
+            }
+            catch { /* log lỗi nếu cần, không throw */ }
+
+            HttpContext.Session.Set(MySetting.CART_KEY, new List<CartItem>());
+            return hoadon;
         }
         [Authorize]
         [HttpPost("/Cart/capture-paypal-order")]
@@ -245,7 +257,7 @@ namespace ECommerce.Controllers
                 var response = await _paypalClient.CaptureOrder(orderID);
 
                 // Lưu database đơn hàng của mình
-                var hoadon = LuuDonHang("PAYPAL");
+                var hoadon = await LuuDonHang("PAYPAL");
 
 
                 return Ok(response);
@@ -266,7 +278,7 @@ namespace ECommerce.Controllers
         }
 
         [Authorize]
-        public IActionResult PaymentCallBack()
+        public async Task<IActionResult> PaymentCallBack()
         {
             var response = _vnPayservice.PaymentExecute(Request.Query);
 
@@ -280,7 +292,7 @@ namespace ECommerce.Controllers
             // Lưu đơn hàng vô database
             try
             {
-                LuuDonHang("VNPAY");
+                await LuuDonHang("VNPAY");
             }
             catch
             {
@@ -290,6 +302,31 @@ namespace ECommerce.Controllers
 
             TempData["Message"] = $"Thanh toán VNPay thành công";
             return RedirectToAction("PaymentSuccess");
+        }
+
+
+        [HttpGet]
+        public async Task<IActionResult> GetProvinces() => Ok(await _ghn.GetProvincesAsync());
+
+        [HttpGet]
+        public async Task<IActionResult> GetDistricts(int provinceId) => Ok(await _ghn.GetDistrictsAsync(provinceId));
+
+        [HttpGet]
+        public async Task<IActionResult> GetWards(int districtId) => Ok(await _ghn.GetWardsAsync(districtId));
+
+        [HttpGet]
+        public async Task<IActionResult> TinhPhiShip(int toDistrictId, string toWardCode)
+        {
+            try
+            {
+                var weight = Cart.Sum(p => p.SoLuong) * 300; // ước lượng 300g/sản phẩm, chỉnh theo thực tế
+                var fee = await _ghn.CalculateFeeAsync(toDistrictId, toWardCode, weight);
+                return Ok(new { fee });
+            }
+            catch (Exception ex)
+            {
+                return BadRequest(new { message = ex.Message });
+            }
         }
     }
 }

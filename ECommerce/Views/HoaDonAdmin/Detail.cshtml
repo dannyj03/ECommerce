@@ -1,0 +1,72 @@
+﻿@model ECommerce.Data.HoaDon
+@{
+    ViewData["Title"] = $"Đơn hàng #{Model.MaHd}";
+    Layout = "_LayoutAdmin";
+    var trangThaiList = (List<ECommerce.Data.TrangThai>)ViewBag.DanhSachTrangThai;
+}
+
+<h3>Chi tiết đơn hàng #@Model.MaHd</h3>
+
+<div class="row mb-4">
+    <div class="col-md-6">
+        <p><b>Khách hàng:</b> @(Model.HoTen ?? Model.MaKhNavigation?.HoTen) (@Model.MaKh)</p>
+        <p><b>Điện thoại:</b> @Model.DienThoai</p>
+        <p><b>Địa chỉ:</b> @Model.DiaChi</p>
+        <p><b>Ngày đặt:</b> @Model.NgayDat.ToString("HH:mm dd/MM/yyyy")</p>
+        <p><b>Thanh toán:</b> @Model.CachThanhToan</p>
+        <p><b>Ghi chú:</b> @(Model.GhiChu ?? "Không có")</p>
+    </div>
+    <div class="col-md-6">
+        <form asp-action="CapNhatTrangThai" method="post">
+            <input type="hidden" name="maHd" value="@Model.MaHd" />
+            <label class="form-label">Trạng thái đơn hàng</label>
+            <select name="trangThaiMoi" class="form-select mb-3">
+                @foreach (var tt in trangThaiList)
+                {
+                    <option value="@tt.MaTrangThai" selected="@(tt.MaTrangThai == Model.MaTrangThai)">
+                        @tt.TenTrangThai
+                    </option>
+                }
+            </select>
+            <button type="submit" class="btn btn-success">Cập nhật trạng thái</button>
+        </form>
+    </div>
+</div>
+
+<h5>Sản phẩm trong đơn</h5>
+<table class="table table-bordered">
+    <thead class="table-light">
+        <tr>
+            <th>Sản phẩm</th>
+            <th>Đơn giá</th>
+            <th>Số lượng</th>
+            <th>Giảm giá</th>
+            <th>Thành tiền</th>
+        </tr>
+    </thead>
+    <tbody>
+        @{
+            double tongTien = 0;
+        }
+        @foreach (var ct in Model.ChiTietHds)
+        {
+            var thanhTien = ct.DonGia * ct.SoLuong * (1 - ct.GiamGia);
+            tongTien += thanhTien;
+            <tr>
+                <td>@ct.MaHhNavigation.TenHh</td>
+                <td>@ct.DonGia.ToString("#,##0")</td>
+                <td>@ct.SoLuong</td>
+                <td>@(ct.GiamGia * 100)%</td>
+                <td>@thanhTien.ToString("#,##0")</td>
+            </tr>
+        }
+    </tbody>
+    <tfoot>
+        <tr>
+            <th colspan="4" class="text-end">Tổng cộng</th>
+            <th>@tongTien.ToString("#,##0") VNĐ</th>
+        </tr>
+    </tfoot>
+</table>
+
+<a asp-action="Index" class="btn btn-secondary">Quay lại danh sách</a>

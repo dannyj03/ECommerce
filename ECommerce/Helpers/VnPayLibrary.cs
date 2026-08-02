@@ -8,8 +8,8 @@ namespace ECommerce.Helpers
 {
     public class VnPayLibrary
     {
-        private readonly SortedList<string, string> _requestData = new SortedList<string, string>(new VnPayCompare());
-        private readonly SortedList<string, string> _responseData = new SortedList<string, string>(new VnPayCompare());
+        private readonly SortedList<string, string> _requestData = new(new VnPayCompare());
+        private readonly SortedList<string, string> _responseData = new(new VnPayCompare());
 
         public void AddRequestData(string key, string value)
         {
@@ -48,7 +48,7 @@ namespace ECommerce.Helpers
             var signData = querystring;
             if (signData.Length > 0)
             {
-                signData = signData.Remove(signData.Length - 1, 1);   
+                signData = signData[..^1];
             }
 
             var vnpSecureHash = Utils.HmacSHA512(vnpHashSecret, signData);
@@ -69,15 +69,9 @@ namespace ECommerce.Helpers
         private string GetResponseData()
         {
             var data = new StringBuilder();
-            if (_responseData.ContainsKey("vnp_SecureHashType"))
-            {
-                _responseData.Remove("vnp_SecureHashType");
-            }
 
-            if (_responseData.ContainsKey("vnp_SecureHash"))
-            {
-                _responseData.Remove("vnp_SecureHash");
-            }
+            _responseData.Remove("vnp_SecureHashType");
+            _responseData.Remove("vnp_SecureHash");
 
             foreach (var (key, value) in _responseData.Where(kv => !string.IsNullOrEmpty(kv.Value)))
             {
@@ -148,7 +142,7 @@ namespace ECommerce.Helpers
 
     public class VnPayCompare : IComparer<string>
     {
-        public int Compare(string x, string y)
+        public int Compare(string? x, string? y)
         {
             if (x == y) return 0;
             if (x == null) return -1;
