@@ -3,6 +3,7 @@ using ECommerce.Helpers;
 using ECommerce.Services;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Options;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -48,10 +49,42 @@ builder.Services.AddSingleton(x => new PaypalClient(
     builder.Configuration["PaypalOptions:Mode"]
 ));
 
+//vnpay
 builder.Services.AddSingleton<IVnPayService, VnPayService>();
 
-builder.Services.Configure<GhnOptions>(builder.Configuration.GetSection("GhnOptions"));
-builder.Services.AddHttpClient<IGhnService, GhnService>();
+//GHN
+builder.Services
+    .AddOptions<GhnOptions>()
+    .Bind(builder.Configuration.GetSection("GhnOptions"))
+    .Validate(options =>
+        !string.IsNullOrWhiteSpace(options.BaseUrl),
+        "Chưa cấu hình GhnOptions:BaseUrl")
+    .Validate(options =>
+        !string.IsNullOrWhiteSpace(options.Token),
+        "Chưa cấu hình GhnOptions:Token")
+    .Validate(options =>
+        options.ShopId > 0,
+        "GhnOptions:ShopId không hợp lệ")
+    .Validate(options =>
+        options.FromDistrictId > 0,
+        "GhnOptions:FromDistrictId không hợp lệ")
+    .Validate(options =>
+        !string.IsNullOrWhiteSpace(options.FromWardCode),
+        "GhnOptions:FromWardCode không hợp lệ")
+    .ValidateOnStart();
+
+builder.Services.AddHttpClient<IGhnService, GhnService>(
+    (serviceProvider, client) =>
+    {
+        var options = serviceProvider
+            .GetRequiredService<IOptions<GhnOptions>>()
+            .Value;
+
+        client.BaseAddress = new Uri(
+            options.BaseUrl.TrimEnd('/') + "/");
+
+        client.Timeout = TimeSpan.FromSeconds(30);
+    });
 
 //Service kiểm tra phân quyền
 builder.Services.AddScoped<IPhanQuyenService, PhanQuyenService>();

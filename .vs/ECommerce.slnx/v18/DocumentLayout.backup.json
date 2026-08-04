@@ -3,36 +3,88 @@
   "WorkspaceRootPath": "E:\\Project 3\\ECommerce\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\helpers\\phanquyenattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\helpers\\phanquyenattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\helpers\\paypalclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\helpers\\paypalclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\helpers\\mysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\helpers\\mysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\helpers\\dataencryptionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\helpers\\dataencryptionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\views\\khachhang\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\views\\khachhang\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\views\\khachhang\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\views\\khachhang\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\controllers\\khachhangadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\khachhangadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\data\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\data\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\viewmodels\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\viewmodels\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\viewmodels\\pendingcheckoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\viewmodels\\pendingcheckoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\services\\ghnservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\services\\ghnservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\services\\ighnservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\services\\ighnservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\services\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\services\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\viewmodels\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\viewmodels\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\services\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\services\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -49,30 +101,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\controllers\\hoadonadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\hoadonadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\views\\khachhang\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\views\\khachhang\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\views\\khachhang\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\views\\khachhang\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\controllers\\khachhangadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\khachhangadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\helpers\\phanquyenattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\helpers\\phanquyenattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -127,10 +155,6 @@
       "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\views\\khachhang\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -141,10 +165,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\viewmodels\\thongkevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\viewmodels\\thongkevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\viewmodels\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\viewmodels\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -173,14 +193,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\data\\phanquyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\data\\phanquyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\helpers\\mysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\helpers\\mysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\helpers\\paypalclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\helpers\\paypalclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|ECommerce\\ECommerce.csproj|e:\\project 3\\ecommerce\\ecommerce\\data\\chude.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -242,206 +254,37 @@
       "DocumentGroups": [
         {
           "DockedHeight": 307,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CheckoutVM.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\CheckoutVM.cs",
-              "RelativeDocumentMoniker": "ECommerce\\ViewModels\\CheckoutVM.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\CheckoutVM.cs",
-              "RelativeToolTip": "ECommerce\\ViewModels\\CheckoutVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "DataEncryptionExtensions.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\DataEncryptionExtensions.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Helpers\\DataEncryptionExtensions.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\DataEncryptionExtensions.cs",
+              "RelativeToolTip": "ECommerce\\Helpers\\DataEncryptionExtensions.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA9wC4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-02T18:38:47.27Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "GhnService.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\GhnService.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Services\\GhnService.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\GhnService.cs",
-              "RelativeToolTip": "ECommerce\\Services\\GhnService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-02T18:47:30.416Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IGhnService.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\IGhnService.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Services\\IGhnService.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\IGhnService.cs",
-              "RelativeToolTip": "ECommerce\\Services\\IGhnService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-02T18:46:59.282Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "_LayoutAdmin.cshtml",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Shared\\_LayoutAdmin.cshtml",
-              "RelativeDocumentMoniker": "ECommerce\\Views\\Shared\\_LayoutAdmin.cshtml",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Shared\\_LayoutAdmin.cshtml",
-              "RelativeToolTip": "ECommerce\\Views\\Shared\\_LayoutAdmin.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAEwA4AAABvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-29T00:27:34.657Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CartController.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\CartController.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Controllers\\CartController.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\CartController.cs",
-              "RelativeToolTip": "ECommerce\\Controllers\\CartController.cs",
-              "ViewState": "AgIAAGUAAAAAAAAAAAAuwH0AAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-26T01:47:26.276Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Checkout.cshtml",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Cart\\Checkout.cshtml",
-              "RelativeDocumentMoniker": "ECommerce\\Views\\Cart\\Checkout.cshtml",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Cart\\Checkout.cshtml",
-              "RelativeToolTip": "ECommerce\\Views\\Cart\\Checkout.cshtml",
-              "ViewState": "AgIAAH0AAAAAAAAAAAAcwO8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-21T20:09:54.475Z",
+              "WhenOpened": "2026-08-04T16:42:52.689Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\appsettings.json",
-              "RelativeDocumentMoniker": "ECommerce\\appsettings.json",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\appsettings.json",
-              "RelativeToolTip": "ECommerce\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-26T03:49:06.604Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Program.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Program.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Program.cs",
-              "RelativeToolTip": "ECommerce\\Program.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAADUAAAA6AAAAAAAAAA==",
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "ECommerce\\ViewModels\\LoginVM.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "ECommerce\\ViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T20:07:49.439Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "DangKy.cshtml",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\KhachHang\\DangKy.cshtml",
-              "RelativeDocumentMoniker": "ECommerce\\Views\\KhachHang\\DangKy.cshtml",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\KhachHang\\DangKy.cshtml",
-              "RelativeToolTip": "ECommerce\\Views\\KhachHang\\DangKy.cshtml",
-              "ViewState": "AgIAADMAAAAAAAAAAAAAAAgAAABJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-08-02T18:19:56.36Z",
+              "WhenOpened": "2026-07-23T19:07:34.535Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "IVnPayService.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\IVnPayService.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Services\\IVnPayService.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\IVnPayService.cs",
-              "RelativeToolTip": "ECommerce\\Services\\IVnPayService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T19:33:24.929Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "DangNhap.cshtml",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\KhachHang\\DangNhap.cshtml",
-              "RelativeDocumentMoniker": "ECommerce\\Views\\KhachHang\\DangNhap.cshtml",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\KhachHang\\DangNhap.cshtml",
-              "RelativeToolTip": "ECommerce\\Views\\KhachHang\\DangNhap.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-08-02T18:28:14.713Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "HoaDonAdminController.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\HoaDonAdminController.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Controllers\\HoaDonAdminController.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\HoaDonAdminController.cs",
-              "RelativeToolTip": "ECommerce\\Controllers\\HoaDonAdminController.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAwwEEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-02T18:30:52.529Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HoaDonAdmin\\Index.cshtml",
-              "RelativeDocumentMoniker": "ECommerce\\Views\\HoaDonAdmin\\Index.cshtml",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HoaDonAdmin\\Index.cshtml",
-              "RelativeToolTip": "ECommerce\\Views\\HoaDonAdmin\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-08-02T18:31:32.235Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Detail.cshtml",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HoaDonAdmin\\Detail.cshtml",
-              "RelativeDocumentMoniker": "ECommerce\\Views\\HoaDonAdmin\\Detail.cshtml",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HoaDonAdmin\\Detail.cshtml",
-              "RelativeToolTip": "ECommerce\\Views\\HoaDonAdmin\\Detail.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAcwEcAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-08-02T18:31:50.841Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "KhachHangAdminController.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\KhachHangAdminController.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Controllers\\KhachHangAdminController.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\KhachHangAdminController.cs",
-              "RelativeToolTip": "ECommerce\\Controllers\\KhachHangAdminController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-02T18:20:59.495Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
               "Title": "RegisterVM.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\RegisterVM.cs",
               "RelativeDocumentMoniker": "ECommerce\\ViewModels\\RegisterVM.cs",
@@ -454,32 +297,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "KhachHangController.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\KhachHangController.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Controllers\\KhachHangController.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\KhachHangController.cs",
-              "RelativeToolTip": "ECommerce\\Controllers\\KhachHangController.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAQwDUAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T05:59:49.205Z",
+              "DocumentIndex": 5,
+              "Title": "DangKy.cshtml",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\KhachHang\\DangKy.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\KhachHang\\DangKy.cshtml",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\KhachHang\\DangKy.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\KhachHang\\DangKy.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwFUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-02T18:19:56.36Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "NotificationService.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\NotificationService.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Helpers\\NotificationService.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\NotificationService.cs",
-              "RelativeToolTip": "ECommerce\\Helpers\\NotificationService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "MySetting.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\MySetting.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Helpers\\MySetting.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\MySetting.cs",
+              "RelativeToolTip": "ECommerce\\Helpers\\MySetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-30T19:28:13.371Z"
+              "WhenOpened": "2026-07-21T20:13:22.248Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 1,
+              "Title": "PaypalClient.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\PaypalClient.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Helpers\\PaypalClient.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\PaypalClient.cs",
+              "RelativeToolTip": "ECommerce\\Helpers\\PaypalClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T19:31:52.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "PhanQuyenAttribute.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\PhanQuyenAttribute.cs",
               "RelativeDocumentMoniker": "ECommerce\\Helpers\\PhanQuyenAttribute.cs",
@@ -492,7 +349,248 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "KhachHangController.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\KhachHangController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\KhachHangController.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\KhachHangController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\KhachHangController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAwwJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T05:59:49.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "KhachHangAdminController.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\KhachHangAdminController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\KhachHangAdminController.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\KhachHangAdminController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\KhachHangAdminController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T18:20:59.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\KhachHang\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\KhachHang\\DangNhap.cshtml",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\KhachHang\\DangNhap.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\KhachHang\\DangNhap.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwCcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-02T18:28:14.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\appsettings.json",
+              "RelativeDocumentMoniker": "ECommerce\\appsettings.json",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\appsettings.json",
+              "RelativeToolTip": "ECommerce\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-26T03:49:06.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\CartController.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAA0CAAAAAAAAAAAcwCICAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T01:47:26.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CheckoutVM.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\CheckoutVM.cs",
+              "RelativeDocumentMoniker": "ECommerce\\ViewModels\\CheckoutVM.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\CheckoutVM.cs",
+              "RelativeToolTip": "ECommerce\\ViewModels\\CheckoutVM.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T18:38:47.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T20:09:54.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GhnService.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\GhnService.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Services\\GhnService.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\GhnService.cs",
+              "RelativeToolTip": "ECommerce\\Services\\GhnService.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAwwN8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T18:47:30.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PendingCheckoutVM.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\PendingCheckoutVM.cs",
+              "RelativeDocumentMoniker": "ECommerce\\ViewModels\\PendingCheckoutVM.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\PendingCheckoutVM.cs",
+              "RelativeToolTip": "ECommerce\\ViewModels\\PendingCheckoutVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:44:56.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Data\\HoaDon.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Data\\HoaDon.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Data\\HoaDon.cs",
+              "RelativeToolTip": "ECommerce\\Data\\HoaDon.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T16:13:19.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Program.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Program.cs",
+              "RelativeToolTip": "ECommerce\\Program.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAcwDYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T20:07:49.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IGhnService.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\IGhnService.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Services\\IGhnService.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\IGhnService.cs",
+              "RelativeToolTip": "ECommerce\\Services\\IGhnService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAswC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T18:46:59.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\CartItem.cs",
+              "RelativeDocumentMoniker": "ECommerce\\ViewModels\\CartItem.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\CartItem.cs",
+              "RelativeToolTip": "ECommerce\\ViewModels\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T20:10:45.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAEwA4AAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-29T00:27:34.657Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 20,
+              "Title": "IVnPayService.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\IVnPayService.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Services\\IVnPayService.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\IVnPayService.cs",
+              "RelativeToolTip": "ECommerce\\Services\\IVnPayService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T19:33:24.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HoaDonAdminController.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\HoaDonAdminController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\HoaDonAdminController.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\HoaDonAdminController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\HoaDonAdminController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T18:30:52.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HoaDonAdmin\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\HoaDonAdmin\\Index.cshtml",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HoaDonAdmin\\Index.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\HoaDonAdmin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-02T18:31:32.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HoaDonAdmin\\Detail.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\HoaDonAdmin\\Detail.cshtml",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HoaDonAdmin\\Detail.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\HoaDonAdmin\\Detail.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwEcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-02T18:31:50.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\NotificationService.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Helpers\\NotificationService.cs",
+              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\NotificationService.cs",
+              "RelativeToolTip": "ECommerce\\Helpers\\NotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T19:28:13.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Shared\\_Layout.cshtml",
@@ -504,7 +602,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 25,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Cart\\Index.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Cart\\Index.cshtml",
@@ -516,7 +614,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 30,
               "Title": "AdminNotificationHub.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Hubs\\AdminNotificationHub.cs",
               "RelativeDocumentMoniker": "ECommerce\\Hubs\\AdminNotificationHub.cs",
@@ -528,7 +626,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 32,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\KhachHangAdmin\\Index.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\KhachHangAdmin\\Index.cshtml",
@@ -540,7 +638,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 26,
               "Title": "_LayoutCustomer.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Shared\\_LayoutCustomer.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Shared\\_LayoutCustomer.cshtml",
@@ -552,7 +650,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 29,
               "Title": "CustomerNotificationHub.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Hubs\\CustomerNotificationHub.cs",
               "RelativeDocumentMoniker": "ECommerce\\Hubs\\CustomerNotificationHub.cs",
@@ -564,7 +662,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 33,
               "Title": "DangNhap.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\AdminAccount\\DangNhap.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\AdminAccount\\DangNhap.cshtml",
@@ -576,7 +674,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 34,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Home\\Index.cshtml",
@@ -588,7 +686,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 31,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\ThongKe\\Index.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\ThongKe\\Index.cshtml",
@@ -600,7 +698,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 35,
               "Title": "ProductItem.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HangHoa\\ProductItem.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\HangHoa\\ProductItem.cshtml",
@@ -612,7 +710,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 36,
               "Title": "Detail.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\HangHoa\\Detail.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\HangHoa\\Detail.cshtml",
@@ -624,7 +722,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 38,
               "Title": "ThongKeController.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\ThongKeController.cs",
               "RelativeDocumentMoniker": "ECommerce\\Controllers\\ThongKeController.cs",
@@ -636,7 +734,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 42,
               "Title": "AdminAccountController.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Controllers\\AdminAccountController.cs",
               "RelativeDocumentMoniker": "ECommerce\\Controllers\\AdminAccountController.cs",
@@ -648,7 +746,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 37,
               "Title": "Profile.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\KhachHang\\Profile.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\KhachHang\\Profile.cshtml",
@@ -660,19 +758,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "LoginVM.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\LoginVM.cs",
-              "RelativeDocumentMoniker": "ECommerce\\ViewModels\\LoginVM.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\LoginVM.cs",
-              "RelativeToolTip": "ECommerce\\ViewModels\\LoginVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-23T19:07:34.535Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 39,
               "Title": "IPhanQuyenService.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\IPhanQuyenService.cs",
               "RelativeDocumentMoniker": "ECommerce\\Helpers\\IPhanQuyenService.cs",
@@ -684,7 +770,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 40,
               "Title": "ThongKeVM.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\ThongKeVM.cs",
               "RelativeDocumentMoniker": "ECommerce\\ViewModels\\ThongKeVM.cs",
@@ -696,7 +782,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 41,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\_ViewStart.cshtml",
@@ -708,7 +794,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 43,
               "Title": "NhanVien.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Data\\NhanVien.cs",
               "RelativeDocumentMoniker": "ECommerce\\Data\\NhanVien.cs",
@@ -720,7 +806,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 44,
               "Title": "ChiTietHd.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Data\\ChiTietHd.cs",
               "RelativeDocumentMoniker": "ECommerce\\Data\\ChiTietHd.cs",
@@ -732,19 +818,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "CartItem.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\CartItem.cs",
-              "RelativeDocumentMoniker": "ECommerce\\ViewModels\\CartItem.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\CartItem.cs",
-              "RelativeToolTip": "ECommerce\\ViewModels\\CartItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-23T20:10:45.898Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 46,
               "Title": "PhongBan.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Data\\PhongBan.cs",
               "RelativeDocumentMoniker": "ECommerce\\Data\\PhongBan.cs",
@@ -756,7 +830,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 45,
               "Title": "HoiDap.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Data\\HoiDap.cs",
               "RelativeDocumentMoniker": "ECommerce\\Data\\HoiDap.cs",
@@ -768,7 +842,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 47,
               "Title": "PhanQuyen.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Data\\PhanQuyen.cs",
               "RelativeDocumentMoniker": "ECommerce\\Data\\PhanQuyen.cs",
@@ -780,7 +854,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 48,
               "Title": "ChuDe.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Data\\ChuDe.cs",
               "RelativeDocumentMoniker": "ECommerce\\Data\\ChuDe.cs",
@@ -792,7 +866,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 49,
               "Title": "ECommerce.csproj",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ECommerce.csproj",
               "RelativeDocumentMoniker": "ECommerce\\ECommerce.csproj",
@@ -804,7 +878,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 51,
               "Title": "index.html",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\wwwroot\\index.html",
               "RelativeDocumentMoniker": "ECommerce\\wwwroot\\index.html",
@@ -816,19 +890,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "MySetting.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\MySetting.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Helpers\\MySetting.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\MySetting.cs",
-              "RelativeToolTip": "ECommerce\\Helpers\\MySetting.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T20:13:22.248Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 60,
               "Title": "ECommerce.csproj.user",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ECommerce.csproj.user",
               "RelativeDocumentMoniker": "ECommerce\\ECommerce.csproj.user",
@@ -840,19 +902,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "PaypalClient.cs",
-              "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\PaypalClient.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Helpers\\PaypalClient.cs",
-              "ToolTip": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\PaypalClient.cs",
-              "RelativeToolTip": "ECommerce\\Helpers\\PaypalClient.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T19:31:52.215Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 59,
               "Title": "ECommerce.csproj.nuget.dgspec.json",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\obj\\ECommerce.csproj.nuget.dgspec.json",
               "RelativeDocumentMoniker": "ECommerce\\obj\\ECommerce.csproj.nuget.dgspec.json",
@@ -864,7 +914,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 58,
               "Title": "ECommerce.csproj.FileListAbsolute.txt",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\obj\\Debug\\net8.0\\ECommerce.csproj.FileListAbsolute.txt",
               "RelativeDocumentMoniker": "ECommerce\\obj\\Debug\\net8.0\\ECommerce.csproj.FileListAbsolute.txt",
@@ -876,7 +926,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 50,
               "Title": "VnPayLibrary.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Helpers\\VnPayLibrary.cs",
               "RelativeDocumentMoniker": "ECommerce\\Helpers\\VnPayLibrary.cs",
@@ -888,7 +938,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 53,
               "Title": "NhaCungCap.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Data\\NhaCungCap.cs",
               "RelativeDocumentMoniker": "ECommerce\\Data\\NhaCungCap.cs",
@@ -900,7 +950,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 54,
               "Title": "VnPaymentResponseModel.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\ViewModels\\VnPaymentResponseModel.cs",
               "RelativeDocumentMoniker": "ECommerce\\ViewModels\\VnPaymentResponseModel.cs",
@@ -912,7 +962,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 52,
               "Title": "_DanhSachHangHoa.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Shared\\_DanhSachHangHoa.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Shared\\_DanhSachHangHoa.cshtml",
@@ -924,7 +974,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 55,
               "Title": "VnPayService.cs",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Services\\VnPayService.cs",
               "RelativeDocumentMoniker": "ECommerce\\Services\\VnPayService.cs",
@@ -936,7 +986,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 56,
               "Title": "PaymentFail.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Cart\\PaymentFail.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Cart\\PaymentFail.cshtml",
@@ -948,7 +998,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 57,
               "Title": "Success.cshtml",
               "DocumentMoniker": "E:\\Project 3\\ECommerce\\ECommerce\\Views\\Cart\\Success.cshtml",
               "RelativeDocumentMoniker": "ECommerce\\Views\\Cart\\Success.cshtml",

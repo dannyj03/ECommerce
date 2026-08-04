@@ -18,6 +18,7 @@
     <div class="container py-5">
         <h1 class="mb-4 fw-bold">Thông tin hóa đơn</h1>
         <form asp-action="Checkout" asp-controller="Cart" method="post">
+            @Html.AntiForgeryToken()
             <div class="row g-5">
                 <!-- Thông tin giao hàng -->
                 <div class="col-md-12 col-lg-6 col-xl-7">
@@ -38,6 +39,9 @@
                                 <option value="">-- Chọn Tỉnh/Thành --</option>
                             </select>
                             <input type="hidden" name="ProvinceId" id="hdProvinceId" />
+                            <input type="hidden"
+                                   name="ProvinceName"
+                                   id="hdProvinceName" />
                         </div>
                         <div class="col-md-4">
                             <label class="form-label">Quận/Huyện <sup>*</sup></label>
@@ -45,6 +49,9 @@
                                 <option value="">-- Chọn Quận/Huyện --</option>
                             </select>
                             <input type="hidden" name="DistrictId" id="hdDistrictId" />
+                            <input type="hidden"
+                                   name="DistrictName"
+                                   id="hdDistrictName" />
                         </div>
                         <div class="col-md-4">
                             <label class="form-label">Phường/Xã <sup>*</sup></label>
@@ -52,6 +59,9 @@
                                 <option value="">-- Chọn Phường/Xã --</option>
                             </select>
                             <input type="hidden" name="WardCode" id="hdWardCode" />
+                            <input type="hidden"
+                                   name="WardName"
+                                   id="hdWardName" />
                         </div>
                     </div>
 
@@ -80,7 +90,7 @@
                     <div class="mt-4">
                         <input type="submit" name="payment" class="btn border-secondary text-uppercase text-primary w-100 py-3 mb-2 fw-bold" value="Đặt hàng (COD)">
                         <input type="submit" name="payment" class="btn border-secondary text-uppercase text-primary w-100 py-3 mb-2 fw-bold" value="Thanh toán VNPay">
-                        <div id="paypal-button-container" class="form-item mt-3" style="max-width:1000px;"></div>
+                        <!--<div id="paypal-button-container" class="form-item mt-3" style="max-width:1000px;"></div>-->
                     </div>
                 </div>
 
@@ -119,13 +129,34 @@
                                     </td>
                                 </tr>
                                 <tr>
-                                    <td colspan="3" class="py-3 text-end fw-bold">Phí vận chuyển:</td>
-                                    <td colspan="2" class="py-3 text-success fw-bold">Miễn phí</td>
+                                    <td colspan="3" class="text-end fw-bold">
+                                        Phí vận chuyển:
+                                    </td>
+
+                                    <td colspan="2"
+                                        class="fw-bold text-success">
+
+                                        <span id="tongShip">
+                                            0 VNĐ
+                                        </span>
+
+                                    </td>
                                 </tr>
                                 <tr>
-                                    <td colspan="3" class="py-3 text-end fw-bold text-uppercase fs-5">Tổng thanh toán:</td>
-                                    <td colspan="2" class="py-3 fw-bold text-danger fs-4">
-                                        @Model.Sum(p => p.ThanhTien).ToString("#,##0") VNĐ
+                                    <td colspan="3"
+                                        class="text-end fw-bold">
+
+                                        Tổng thanh toán
+
+                                    </td>
+
+                                    <td colspan="2"
+                                        class="fw-bold text-danger">
+
+                                        <span id="tongTien">
+                                            @Model.Sum(x => x.ThanhTien).ToString("#,##0") VNĐ
+                                        </span>
+
                                     </td>
                                 </tr>
                             </tbody>
@@ -138,104 +169,276 @@
 </div>
 <!-- Checkout Page End -->
 @section Scripts {
-    <!-- Tải Paypal SDK -->
+    <partial name="_ValidationScriptsPartial" />
+
     <script src="https://www.paypal.com/sdk/js?client-id=@ViewBag.PaypalClientdId"></script>
+
     <script>
-        $(document).ready(function() {
-            // Checkbox Ẩn/Hiện thông tin người nhận
-            $("#GiongKhachHang").change(function() {
-                if ($(this).prop("checked")) {
-                    $(this).val(true);
-                    $(".delivery-info").addClass("d-none");
-                } else {
-                    $(this).val(false);
-                    $(".delivery-info").removeClass("d-none");
+        $(function() {
+            const tongTienHang =
+                Number('@Model.Sum(x => x.ThanhTien)');
+
+            function dinhDangTien(soTien) {
+                return Number(soTien)
+                    .toLocaleString('vi-VN') + ' VNĐ';
+            }
+
+            function datLaiPhiShip() {
+                $('#hdPhiVanChuyen').val(0);
+                $('#txtPhiShip').text('0 VNĐ');
+                $('#tongShip').text('0 VNĐ');
+                $('#tongTien').text(dinhDangTien(tongTienHang));
+                $('#boxPhiShip').hide();
+            }
+
+            function hienThiLoi(message) {
+                alert(message);
+                datLaiPhiShip();
+            }
+
+            // Tải danh sách tỉnh/thành.
+            $.ajax({
+                url: '/Cart/GetProvinces',
+                method: 'GET',
+                success: function(data) {
+                    data.forEach(function(province) {
+                        $('#ddlProvince').append(
+                            `<option value="${province.provinceID}">
+                                        ${province.provinceName}
+                                     </option>`
+                        );
+                    });
+                },
+                error: function(xhr) {
+                    hienThiLoi(
+                        xhr.responseJSON?.message ??
+                        'Không tải được danh sách tỉnh/thành.'
+                    );
                 }
             });
-        });
 
-        // Tích hợp PayPal Buttons
-        paypal.Buttons({
-            style: {
-                layout: 'vertical',
-                color: 'gold',
-                shape: 'rect',
-                label: 'paypal'
-            },
-            createOrder: (data, actions) => {
-                return fetch("/Cart/create-paypal-order", {
-                    method: "post",
-                }).then((response) => {
-                    if (!response.ok) {
-                        return response.json().then(error => { throw error; });
+            // Khi chọn tỉnh/thành.
+            $('#ddlProvince').on('change', function() {
+                const provinceId = Number($(this).val());
+                const provinceName =
+                    $('#ddlProvince option:selected')
+                        .text()
+                        .trim();
+
+                $('#hdProvinceId').val(provinceId || '');
+                $('#hdProvinceName').val(provinceName);
+
+                $('#ddlDistrict')
+                    .prop('disabled', true)
+                    .html(
+                        '<option value="">-- Chọn Quận/Huyện --</option>'
+                    );
+
+                $('#ddlWard')
+                    .prop('disabled', true)
+                    .html(
+                        '<option value="">-- Chọn Phường/Xã --</option>'
+                    );
+
+                $('#hdDistrictId').val('');
+                $('#hdWardCode').val('');
+
+                datLaiPhiShip();
+
+                if (!provinceId) {
+                    return;
+                }
+
+                $.ajax({
+                    url: '/Cart/GetDistricts',
+                    method: 'GET',
+                    data: {
+                        provinceId: provinceId
+                    },
+                    success: function(data) {
+                        data.forEach(function(district) {
+                            $('#ddlDistrict').append(
+                                `<option value="${district.districtID}">
+                                            ${district.districtName}
+                                         </option>`
+                            );
+                        });
+
+                        $('#ddlDistrict').prop(
+                            'disabled',
+                            false
+                        );
+                    },
+                    error: function(xhr) {
+                        hienThiLoi(
+                            xhr.responseJSON?.message ??
+                            'Không tải được danh sách quận/huyện.'
+                        );
                     }
-                    return response.json();
-                }).then((order) => order.id)
-                    .catch(error => alert(error.message));
-            },
-            onApprove: (data, actions) => {
-                return fetch(`/Cart/capture-paypal-order?orderId=${data.orderID}`, {
-                    method: "post",
-                }).then((response) => {
-                    if (!response.ok) {
-                        return response.json().then(error => { throw error; });
-                    }
-                    // Chuyển hướng khi thanh toán thành công
-                    window.location.href = "/Cart/PaymentSuccess";
-                }).catch(error => alert(error.message));
-            }
-        }).render('#paypal-button-container');
-    </script>
-
-    @section Scripts {
-    <script>
-        $(function () {
-            $.get('/Cart/GetProvinces', function (data) {
-                data.forEach(p => $('#ddlProvince').append(`<option value="${p.provinceID}">${p.provinceName}</option>`));
-            });
-
-            $('#ddlProvince').on('change', function () {
-                const provinceId = $(this).val();
-                $('#hdProvinceId').val(provinceId);
-                $('#ddlDistrict').prop('disabled', true).html('<option value="">-- Chọn Quận/Huyện --</option>');
-                $('#ddlWard').prop('disabled', true).html('<option value="">-- Chọn Phường/Xã --</option>');
-                $('#boxPhiShip').hide();
-                if (!provinceId) return;
-
-                $.get('/Cart/GetDistricts', { provinceId }, function (data) {
-                    data.forEach(d => $('#ddlDistrict').append(`<option value="${d.districtID}">${d.districtName}</option>`));
-                    $('#ddlDistrict').prop('disabled', false);
                 });
             });
 
-            $('#ddlDistrict').on('change', function () {
-                const districtId = $(this).val();
-                $('#hdDistrictId').val(districtId);
-                $('#ddlWard').prop('disabled', true).html('<option value="">-- Chọn Phường/Xã --</option>');
-                $('#boxPhiShip').hide();
-                if (!districtId) return;
+            // Khi chọn quận/huyện.
+            $('#ddlDistrict').on('change', function() {
+                const districtId = Number($(this).val());
+                const districtName =
+                    $('#ddlDistrict option:selected')
+                        .text()
+                        .trim();
 
-                $.get('/Cart/GetWards', { districtId }, function (data) {
-                    data.forEach(w => $('#ddlWard').append(`<option value="${w.wardCode}">${w.wardName}</option>`));
-                    $('#ddlWard').prop('disabled', false);
+                $('#hdDistrictId').val(districtId || '');
+                $('#hdDistrictName').val(districtName);
+
+                $('#ddlWard')
+                    .prop('disabled', true)
+                    .html(
+                        '<option value="">-- Chọn Phường/Xã --</option>'
+                    );
+
+                $('#hdWardCode').val('');
+
+                datLaiPhiShip();
+
+                if (!districtId) {
+                    return;
+                }
+
+                $.ajax({
+                    url: '/Cart/GetWards',
+                    method: 'GET',
+                    data: {
+                        districtId: districtId
+                    },
+                    success: function(data) {
+                        data.forEach(function(ward) {
+                            $('#ddlWard').append(
+                                `<option value="${ward.wardCode}">
+                                            ${ward.wardName}
+                                         </option>`
+                            );
+                        });
+
+                        $('#ddlWard').prop(
+                            'disabled',
+                            false
+                        );
+                    },
+                    error: function(xhr) {
+                        hienThiLoi(
+                            xhr.responseJSON?.message ??
+                            'Không tải được danh sách phường/xã.'
+                        );
+                    }
                 });
             });
 
-            $('#ddlWard').on('change', function () {
-                const wardCode = $(this).val();
-                const districtId = $('#ddlDistrict').val();
+            // Khi chọn phường/xã thì mới tính phí.
+            $('#ddlWard').on('change', function() {
+                const districtId =
+                    Number($('#ddlDistrict').val());
+
+                const wardCode =
+                    String($(this).val() ?? '');
+
+                const wardName =
+                    $('#ddlWard option:selected')
+                        .text()
+                        .trim();
+
                 $('#hdWardCode').val(wardCode);
-                if (!wardCode) return;
+                $('#hdWardName').val(wardName);
 
-                $.get('/Cart/TinhPhiShip', { toDistrictId: districtId, toWardCode: wardCode }, function (res) {
-                    $('#hdPhiVanChuyen').val(res.fee);
-                    $('#txtPhiShip').text(res.fee.toLocaleString('vi-VN') + ' VNĐ');
-                    $('#boxPhiShip').show();
-                }).fail(function (xhr) {
-                    alert('Không tính được phí ship: ' + (xhr.responseJSON?.message || 'Lỗi'));
+                datLaiPhiShip();
+
+                if (!districtId || !wardCode) {
+                    return;
+                }
+
+                $('#txtPhiShip').text('Đang tính...');
+                $('#boxPhiShip').show();
+
+                $.ajax({
+                    url: '/Cart/TinhPhiShip',
+                    method: 'GET',
+                    data: {
+                        toDistrictId: districtId,
+                        toWardCode: wardCode
+                    },
+                    success: function(response) {
+                        const fee = Number(response.fee);
+
+                        $('#hdPhiVanChuyen').val(fee);
+
+                        $('#txtPhiShip').text(
+                            dinhDangTien(fee)
+                        );
+
+                        $('#tongShip').text(
+                            dinhDangTien(fee)
+                        );
+
+                        $('#tongTien').text(
+                            dinhDangTien(
+                                tongTienHang + fee
+                            )
+                        );
+
+                        $('#boxPhiShip').show();
+                    },
+                    error: function(xhr) {
+                        hienThiLoi(
+                            xhr.responseJSON?.message ??
+                            'Không tính được phí vận chuyển.'
+                        );
+                    }
                 });
             });
+
+            // Bắt buộc chọn địa chỉ GHN trước khi gửi form.
+            $('form').on('submit', function(event) {
+                const provinceId =
+                    $('#hdProvinceId').val();
+
+                const districtId =
+                    $('#hdDistrictId').val();
+
+                const wardCode =
+                    $('#hdWardCode').val();
+
+                const shippingFee =
+                    Number($('#hdPhiVanChuyen').val());
+
+                if (!provinceId ||
+                    !districtId ||
+                    !wardCode ||
+                    shippingFee <= 0) {
+
+                    event.preventDefault();
+
+                    alert(
+                        'Vui lòng chọn đầy đủ địa chỉ và chờ hệ thống tính phí vận chuyển.'
+                    );
+
+                    return false;
+                }
+
+                return true;
+            });
+
+            // Ẩn/hiện thông tin cá nhân.
+            $('#GiongKhachHang').on('change', function() {
+                const checked = $(this).prop('checked');
+
+                $(this).val(checked);
+
+                if (checked) {
+                    $('.delivery-info').addClass('d-none');
+                } else {
+                    $('.delivery-info').removeClass('d-none');
+                }
+            });
+
+            // PayPal sẽ sửa tiếp ở phần thanh toán online.
         });
     </script>
-}
 }

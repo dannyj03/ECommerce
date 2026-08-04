@@ -33,6 +33,24 @@ public partial class HoaDon
 
     public string? GhiChu { get; set; }
 
+    public int? ProvinceId { get; set; }
+
+    public string? ProvinceName { get; set; }
+
+    public int? DistrictId { get; set; }
+
+    public string? DistrictName { get; set; }
+
+    public string? WardCode { get; set; }
+
+    public string? WardName { get; set; }
+
+    public string? GhnOrderCode { get; set; }
+
+    public string? GhnStatus { get; set; }
+
+    public string? GhnError { get; set; }
+
     public virtual ICollection<ChiTietHd> ChiTietHds { get; set; } = new List<ChiTietHd>();
 
     public virtual KhachHang MaKhNavigation { get; set; } = null!;
